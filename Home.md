@@ -1,5 +1,5 @@
 # 动态改变html文字大小，计算rem
-var dpr, rem, scale;
+`var dpr, rem, scale;
 var docEl = document.documentElement;
 var fontEl = document.createElement('style');
 var metaEl = document.querySelector('meta[name="viewport"]');
@@ -31,3 +31,4 @@ window.px2rem = function(v) {
 
 window.dpr = dpr;
 window.rem = rem;
+`
